@@ -8,6 +8,8 @@ It also publishes the best cached answers to every customer with [Redis Agent Pl
 
 I walk through the code and the demo in this video: [Semantic Caching in .NET With Redis Vector Search and Agent Playbooks](https://youtu.be/ArSfU9uzWhs).
 
+This project is sponsored by Redis. To try Agent Playbooks and the rest of Redis Iris, start here: **[Redis Iris](https://fandf.co/4jBHLji)**.
+
 ![Architecture: exact match, close match, yes/no check, then the model](docs/architecture.png)
 
 The whole flow is four steps, and each one returns an answer or `null`:
@@ -244,7 +246,7 @@ Entries expire after 30 minutes.
 
 ## Agent Playbooks
 
-The cache is scoped to one customer and forgets after 30 minutes. Some answers are the same for everybody and worth keeping, such as how to rotate an API key. Agent Playbooks is a reviewed registry that agents can search, and this app uses its FAQs.
+The cache is scoped to one customer and forgets after 30 minutes. Some answers are the same for everybody and worth keeping, such as how to rotate an API key. Agent Playbooks is a reviewed registry that agents can search, and this app uses its FAQs. It is part of [Redis Iris](https://fandf.co/4jBHLji).
 
 ```mermaid
 sequenceDiagram
